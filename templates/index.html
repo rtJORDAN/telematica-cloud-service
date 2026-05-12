@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telemática Cloud Service</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <section class="hero">
+            <span class="badge">Examen 3 · Contenedores</span>
+            <h1>Telemática Cloud Service</h1>
+            <p class="subtitle">
+                Servicio web desplegado con Flask, Docker y buenas prácticas de documentación.
+            </p>
+        </section>
+
+        <section class="grid">
+            <article class="card">
+                <h2>Proyecto</h2>
+                <p>
+                    Esta aplicación demuestra el despliegue de un servicio web consumible
+                    desde un contenedor Docker, listo para ejecutarse en un servidor en la nube.
+                </p>
+            </article>
+
+            <article class="card">
+                <h2>Estudiante</h2>
+                <p><strong>Jordan Restrepo Tobón</strong></p>
+                <p>Asignatura: Telemática</p>
+            </article>
+
+            <article class="card">
+                <h2>Tecnologías</h2>
+                <ul>
+                    <li>Python + Flask</li>
+                    <li>Gunicorn</li>
+                    <li>Docker</li>
+                    <li>GitHub</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h2>Estado del servicio</h2>
+                <p>
+                    Endpoint disponible:
+                    <a href="/health">/health</a>
+                </p>
+                <p>Permite verificar que la aplicación está activa.</p>
+            </article>
+        </section>
+
+        <footer>
+            Examen 3 de Telemática · Servicio desplegable mediante Dockerfile
+        </footer>
+    </main>
+</body>
+</html>
